@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		4F854EBE2F744CA5005CAE5E /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F854EBD2F744CA5005CAE5E /* DashboardView.swift */; };
+		4F854EC02F744CC5005CAE5E /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F854EBF2F744CC5005CAE5E /* TrendsView.swift */; };
+		4F854EC22F744CDE005CAE5E /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F854EC12F744CDE005CAE5E /* InsightsView.swift */; };
+		4F854EC42F744D4D005CAE5E /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F854EC32F744D4D005CAE5E /* GoalsView.swift */; };
 		4FEDD9E52F50B1CE00DC1E37 /* MyHealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FEDD9E42F50B1CE00DC1E37 /* MyHealthApp.swift */; };
 		4FEDD9E72F50B1CE00DC1E37 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FEDD9E62F50B1CE00DC1E37 /* ContentView.swift */; };
 		4FEDD9E92F50B1CF00DC1E37 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4FEDD9E82F50B1CF00DC1E37 /* Assets.xcassets */; };
@@ -14,6 +18,7 @@
 		4FEDD9F62F50B1CF00DC1E37 /* MyHealthTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FEDD9F52F50B1CF00DC1E37 /* MyHealthTests.swift */; };
 		4FEDDA002F50B1CF00DC1E37 /* MyHealthUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FEDD9FF2F50B1CF00DC1E37 /* MyHealthUITests.swift */; };
 		4FEDDA022F50B1CF00DC1E37 /* MyHealthUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FEDDA012F50B1CF00DC1E37 /* MyHealthUITestsLaunchTests.swift */; };
+		4FEDDA102F50CC6B00DC1E37 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FEDDA0F2F50CC6B00DC1E37 /* HealthKitManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,6 +39,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		4F854EBD2F744CA5005CAE5E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		4F854EBF2F744CC5005CAE5E /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
+		4F854EC12F744CDE005CAE5E /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		4F854EC32F744D4D005CAE5E /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
 		4FEDD9E12F50B1CE00DC1E37 /* MyHealth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyHealth.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4FEDD9E42F50B1CE00DC1E37 /* MyHealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyHealthApp.swift; sourceTree = "<group>"; };
 		4FEDD9E62F50B1CE00DC1E37 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -44,6 +53,9 @@
 		4FEDD9FB2F50B1CF00DC1E37 /* MyHealthUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyHealthUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4FEDD9FF2F50B1CF00DC1E37 /* MyHealthUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyHealthUITests.swift; sourceTree = "<group>"; };
 		4FEDDA012F50B1CF00DC1E37 /* MyHealthUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyHealthUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		4FEDDA0E2F50C91D00DC1E37 /* MyHealth.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MyHealth.entitlements; sourceTree = "<group>"; };
+		4FEDDA0F2F50CC6B00DC1E37 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		4FEDDA112F50CDA000DC1E37 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -94,10 +106,17 @@
 		4FEDD9E32F50B1CE00DC1E37 /* MyHealth */ = {
 			isa = PBXGroup;
 			children = (
+				4FEDDA112F50CDA000DC1E37 /* Info.plist */,
+				4FEDDA0E2F50C91D00DC1E37 /* MyHealth.entitlements */,
 				4FEDD9E42F50B1CE00DC1E37 /* MyHealthApp.swift */,
 				4FEDD9E62F50B1CE00DC1E37 /* ContentView.swift */,
 				4FEDD9E82F50B1CF00DC1E37 /* Assets.xcassets */,
 				4FEDD9EA2F50B1CF00DC1E37 /* Preview Content */,
+				4FEDDA0F2F50CC6B00DC1E37 /* HealthKitManager.swift */,
+				4F854EBD2F744CA5005CAE5E /* DashboardView.swift */,
+				4F854EBF2F744CC5005CAE5E /* TrendsView.swift */,
+				4F854EC12F744CDE005CAE5E /* InsightsView.swift */,
+				4F854EC32F744D4D005CAE5E /* GoalsView.swift */,
 			);
 			path = MyHealth;
 			sourceTree = "<group>";
@@ -257,8 +276,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4F854EC02F744CC5005CAE5E /* TrendsView.swift in Sources */,
 				4FEDD9E72F50B1CE00DC1E37 /* ContentView.swift in Sources */,
+				4F854EBE2F744CA5005CAE5E /* DashboardView.swift in Sources */,
+				4F854EC22F744CDE005CAE5E /* InsightsView.swift in Sources */,
+				4F854EC42F744D4D005CAE5E /* GoalsView.swift in Sources */,
 				4FEDD9E52F50B1CE00DC1E37 /* MyHealthApp.swift in Sources */,
+				4FEDDA102F50CC6B00DC1E37 /* HealthKitManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -414,13 +438,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyHealth/MyHealth.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MyHealth/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyHealth/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "This app may write workout data to your Health app.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -442,13 +470,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyHealth/MyHealth.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MyHealth/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyHealth/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "This app may write workout data to your Health app.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
